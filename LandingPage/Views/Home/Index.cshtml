@@ -1,0 +1,152 @@
+﻿@{
+
+    ViewData["Title"] = "Home Page";
+
+}
+
+
+
+<!--
+
+    Parte 01
+
+-->
+
+<div class="container" style="background-color: #e9ecef; padding: 20px;">
+    <div class="row">
+        <div class="col-12 col-md-8">
+        <h1>O combustível para suas <br />melhores linhas de códigos.</h1>
+
+        <p>DevGrind é um café de grãos especiais, torrado artesanalmente para maximizar o foco e <br />a energia dos desenvolvedores e profissionais de tecnologia </p>
+        </div>
+
+        <div class="col-12 col-md-4">
+            <img src="~/img/cafe-pacote.jpg" width="250" height="250" />
+        </div>
+    </div>
+    <button class="btn btn-primary mt-3">Quero o meu</button>
+</div>
+
+
+
+
+
+<div class="container text-center">
+
+    <h3 class="mt-4">Porque escolher o café DevGrind</h3>
+
+    <div class="row">
+        <span class="border"></span>
+        <div class="col-4" style="border:"><h5>🚀 Máximo foco</h5><h6>Grãos com perfil de torra que potencializa a cafeína de forma estável sem picos de ansiedade.</h6></div>
+
+        <div class="col-4" style="border:"><h5>🌱 Origem Sustentável</h5><h6>Trabalhamos com pequenos que utilizam práticas agrícolas sustentáveis e de comécio justo.</h6> </div>
+        <div class="col-4" style="border:" ><h5>🚚 Entrega rápida</h5> <h6>Receba seu café recém-torrado na porta da sua casa ou escritório, sem complicações.</h6> </div>
+        </div>
+        <br />
+        </div>
+
+<h1 class="text-center mb-4">Nossos Planos de Assinatura!</h1>
+<div class="row">
+
+    <div class="col-12 col-md-6 col-lg-4 mb-3">
+        <div class="card">
+
+            <div class="card-body">
+                <h5 class="card-title">Plano Dev.Jr</h5>
+                <h5>R$ 49,90/mês</h5>
+                <p class="card-text">
+                    250g de café esepcial por mês <br />
+                    Grãos moídos ou inteiros <br />
+                    Acesso à comunidade
+                </p>
+
+                <a href="#" class="btn btn-primary">Assinar Agora</a>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="col-12 col-md-6 col-lg-4 mb-3">
+
+        <div class="card-body text-center">
+            <div class="container" style="background-color: blue; color: white; padding: 20px; text-align:center">
+                <h5 class="card-title">Plano Pleno</h5>
+            </div>
+
+            <div class="card">
+
+                <p class="card-text">R$ 89,90/mês</p>
+
+                <p class="card-text">500g de café especial por mês <br> Dois perfis de torra diferentes <br> Brindes exclusivos <br> Acesso à comunidade</p>
+
+                <a href="#" class="btn btn-primary">Assinar agora</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="col-12 col-md-6 col-lg-4 mb-3">
+
+        <div class="card">
+
+            <div class="card-body">
+                <h5 class="card-title">Plano Sênior</h5>
+                <h5>R$ 129,90/mês</h5>
+                <p class="card-text">
+                    1kg de café esepcial por mês <br />
+                    Acesso a microlotes raros <br />
+                    Suporte Prioritário <br>
+                    Todos os benefícios anteriores
+                    
+                </p>
+                <a href="#" class="btn btn-primary">Assinar Agora</a>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container" style="background-color: #e9ecef; padding: 20px; text-align:center">
+        <h2>Ficou com alguma dúvida?</h2>
+        <p>Nossa equipe está pronta para te ajudar.</p>
+        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exemploModal"> Abrir formulário de contato </button>
+    </div>
+    <div class="modal fade" id="exemploModal" tabindex="-1" aria-labelledby="exemploModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exemploModalLabel">Título do Modal</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="nome" class="form-label">Seu Nome</label>
+                            <input type="text" class="form-control" id="nome">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Seu E-mail</label>
+                            <input type="email" class="form-control" id="email">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="mensagem" class="form-label">Mensagem</label>
+                            <textarea class="form-control" id="mensagem" rows="3"></textarea>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-" data-bs-dismiss="modal">Fechar</button>
+                    <button type="button" class="btn btn-primary">Salvar Mudanças</button>
+
+                </div>
+
+</div>
